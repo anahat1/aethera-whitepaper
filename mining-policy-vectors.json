@@ -1,0 +1,49 @@
+{
+  "blockTargetSeconds": 2,
+  "intervalBlocks": 15768000,
+  "totalMinedBlocks": 63072000,
+  "grossMiningCapWei": "1000000000000000000000000",
+  "genesisWei": "0",
+  "totalGrossMinedWei": "1000000000000000000000000",
+  "outstandingAtMiningEndWei": "595169999999999991998338",
+  "stakingLifetimeCap": null,
+  "stakingRewardWeiPerBlock": null,
+  "intervals": [
+    {
+      "interval": 1,
+      "blocks": 15768000,
+      "ordinaryRewardWei": "33823778116015560",
+      "lastRewardWei": "33823778116015560",
+      "grossMinedWei": "533333333333333350080000",
+      "intervalBurnWei": "80000000000000002512000",
+      "outstandingWei": "453333333333333347568000"
+    },
+    {
+      "interval": 2,
+      "blocks": 15768000,
+      "ordinaryRewardWei": "16911889058007780",
+      "lastRewardWei": "16911889058007780",
+      "grossMinedWei": "266666666666666675040000",
+      "intervalBurnWei": "108000000000000003391200",
+      "outstandingWei": "612000000000000019216800"
+    },
+    {
+      "interval": 3,
+      "blocks": 15768000,
+      "ordinaryRewardWei": "8455944529003890",
+      "lastRewardWei": "8455944529003890",
+      "grossMinedWei": "133333333333333337520000",
+      "intervalBurnWei": "111800000000000003510520",
+      "outstandingWei": "633533333333333353226280"
+    },
+    {
+      "interval": 4,
+      "blocks": 15768000,
+      "ordinaryRewardWei": "4227972264501945",
+      "lastRewardWei": "4227972233101945",
+      "grossMinedWei": "66666666666666637360000",
+      "intervalBurnWei": "105029999999999998587942",
+      "outstandingWei": "595169999999999991998338"
+    }
+  ]
+}
